@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Cockatoo Saw Everything answers</title>
+<meta name="claude:search" content="Answer checker for the elimination puzzle book The Cockatoo Saw Everything. Readers choose a chapter and type the animal they think is the killer, and the page says whether they are right, with optional hints. Styled like a police case file with a manila folder, a typed label and a row of gingernut biscuits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121519);--ink:light-dark(#1d1b18,#eef0f2);--muted:light-dark(#5a5650,#a9afb6);--line:light-dark(#d9d4cb,#323840);--folder:light-dark(#e8c46a,#4a3c1c);--folder-ink:light-dark(#2a2210,#f6e7bd);--blue:light-dark(#1f4e79,#8dbbe6);--blue-soft:light-dark(#e3edf6,#1a2b3b);--good:light-dark(#2f7350,#83d6a6);--good-soft:light-dark(#e2f2e8,#18301f);--warn:light-dark(#9a4a12,#f2b06a);--warn-soft:light-dark(#fbeadb,#3a2614);--card:light-dark(#ffffff,#1a1e23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.typed{font-family:"Special Elite","Courier New",monospace;font-weight:400}
+button,input,select{font:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--folder);color:var(--folder-ink);padding:clamp(28px,5vw,56px) max(5vw,16px) 0}
+.top .in{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,4vw,48px);align-items:end}
+.top p{margin:0}
+.series{font-weight:700}
+.top h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:.3rem 0 .6rem}
+.lede{max-width:34rem;margin-bottom:clamp(20px,4vw,40px)!important}
+.top svg{width:100%;height:auto;display:block}
+@media(max-width:700px){.top .in{grid-template-columns:minmax(0,1fr)}.top svg{max-width:420px;margin:0 auto}}
+</style>
+<header class="top">
+ <div class="in">
+  <div>
+   <p class="series">Suspect Species</p>
+   <h1>Who killed Dr Tolliver?</h1>
+   <p class="lede">Check your answer to <i>The Cockatoo Saw Everything</i>. Choose the chapter, then type the killer’s scientific name exactly as it’s printed in the book.</p>
+  </div>
+  <svg viewBox="0 0 460 300" role="img" aria-label="A case file with a typed label, and nine gingernut biscuits">
+   <path d="M30 70 h120 l20 -24 h100 l20 24 h140 v230 H30Z" fill="#c99a3b"/>
+   <path d="M30 96 H430 V300 H30Z" fill="#f1d68e"/>
+   <path d="M30 96 H430" stroke="#a87a25" stroke-width="3"/>
+   <rect x="78" y="126" width="304" height="64" fill="#fffaf0" stroke="#a87a25" stroke-width="2"/>
+   <text x="230" y="153" text-anchor="middle" font-family="Special Elite, Courier New, monospace" font-size="17" fill="#2a2210">CASE FILE: DR M. TOLLIVER</text>
+   <text x="230" y="178" text-anchor="middle" font-family="Special Elite, Courier New, monospace" font-size="15" fill="#2a2210">Last Chance Research Station</text>
+   <g transform="rotate(-7 330 220)"><rect x="262" y="198" width="138" height="42" fill="none" stroke="#b23a2a" stroke-width="4" rx="4"/><text x="331" y="228" text-anchor="middle" font-family="Special Elite, Courier New, monospace" font-size="24" fill="#b23a2a">UNSOLVED</text></g>
+   <g id="bix"></g>
+  </svg>
+ </div>
+</header>
+
+<style>
+main{max-width:1000px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px) 48px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,40px);align-items:start}
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:clamp(18px,3vw,26px);display:grid;gap:14px}
+h2{font-size:26px;line-height:1.1;margin:0}
+label{font-weight:700;display:block;margin-bottom:6px}
+select,input[type=text]{width:100%;min-height:48px;font-size:17px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+input[type=text]{font-style:italic}
+.go{min-height:48px;border:0;border-radius:10px;padding:10px 20px;background:var(--blue);color:var(--card);font-weight:700;cursor:pointer;justify-self:start}
+.go:disabled{opacity:.6;cursor:progress}
+.help,.small{color:var(--muted);font-size:15px;margin:0}
+.result{border-radius:10px;padding:14px 16px;display:grid;gap:8px}
+.result p{margin:0}
+.good{background:var(--good-soft);border:1.5px solid var(--good)}
+.good .big{font-family:"Special Elite","Courier New",monospace;font-size:28px;line-height:1.15;color:var(--good)}
+.warn{background:var(--warn-soft);border:1.5px solid var(--warn)}
+.warn strong{color:var(--warn)}
+.near{background:var(--blue-soft);border:1.5px solid var(--blue)}
+.near strong{color:var(--blue)}
+@media (prefers-reduced-motion:no-preference){.result{animation:pop .25s ease-out}@keyframes pop{from{transform:translateY(4px);opacity:.4}to{transform:none;opacity:1}}}
+</style>
+<main>
+ <section class="card" aria-labelledby="ct">
+  <h2 id="ct">Name the killer</h2>
+  <form id="f" autocomplete="off" style="display:grid;gap:14px">
+   <div><label for="ch">Chapter</label><select id="ch" name="ch"><option value="">Choose a chapter</option></select></div>
+   <div><label for="nm">Killer’s scientific name</label><input type="text" id="nm" name="nm" spellcheck="false" autocapitalize="off" placeholder="e.g. Vombatus ursinus"></div>
+   <button class="go" id="go" type="submit">Check answer</button>
+   <p class="help">Capitals and spaces don’t matter. The same animal can appear in many chapters, so the chapter has to be right too.</p>
+  </form>
+  <div id="res" aria-live="polite"></div>
+ </section>
+
+ <section class="card" aria-labelledby="ht">
+  <h2 id="ht">Need a biscuit?</h2>
+  <p class="small">Opal talks for gingernuts. Each hint costs one and gives a little more away, so open them one at a time.</p>
+  <div id="hl" style="display:grid;gap:12px"></div>
+ </section>
+ <p class="small" style="grid-column:1/-1">Your answer is checked on this page and never sent anywhere. The answer isn’t stored in readable form, so the page’s code won’t give it away.</p>
+</main>
+
+<style>
+.hint{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:8px}
+.hint p{margin:0}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.q{min-height:44px;border-radius:10px;padding:8px 16px;background:transparent;color:var(--blue);border:1.5px solid var(--blue);font-weight:700;cursor:pointer}
+.q.solid{background:var(--blue);color:var(--card)}
+</style>
+
+<script>
+{
+const C = {"salt": "f2b0cd60d7bd4f13fc1447a6f665d432", "it": 120000, "known": "001d1c6e2e11003cadf73785004a70f872fc0052a096912b00653f1a80ec00c18f5191fb00cee31c8e39013608bdeddb0147ffd8870401eb717b85b70275427247d902856adedb06028ecefdef9902a057c0e39403479c0107c6036dacab6b09043b61f619aa0455604d5eee04be373dd6ab04e3a143e03404fdc347cacd05f296aac5e905fa3f43e4b1060a8bb8a3d006b25f2a2dd10829c09dd6ad08a1fd4a198408f925cafac408fab02753e3091b35edae4409366e83c55a0a5b51aacf5f0b01fa3133810b18040241bf0b837e7df9da0be00bf173d40bfb0710efa50c475ad9346a0c698aedd6bf0c772b1292760c88bb9d51e90cde9974aacd0d8559dd99420dc48940c0400dc72f8f0bd70ddd7ef009860e061595f5190e3706e32da40edc83fc13b90f08aa0716470f3c2cc8b7c60fa68eff3ed10fb0bd857eb70fe297e4c57d10182e289cf2107718f49be910a893e4771510bc575295d610f7a2b5d57b116510eb0d891182dc5745191183bfd2579a11ae624dcc55127427bf1e1013462baf4d201364388744cd139b0876ee2013a54121fb0b14a06ca13d8f15681c331505156e6188154c15d79926563116448b3e61cc168cd98bd4c6171fe42a3d4817387d691fca183b3bf97ffd185d7cc427ad18858a7d17c418f191d22c4d19959e8f1a2419a0d9cd3fb319cd560adc371aafa21b39181acb6ef7e7b81ba3f561e4031c57d8cddc901c9581a283531cc14893a2311d16aad6b9a51d42b3007a4b1d9321944c6c1e4c0ad30b7c1e73cfc0b4e21f0d83e5b2f71f2c1e68a2791f8d6d8d324f1f96ad3f7b581fa4b43c30b81fc4b1c3f3632056ef565c28206f8ac27a5d20ece232121921861a64307c220360a98cdf2288aa2a8a7023a1b4e37da123a269365ed2240dea0ebce7245a004da4c124797c574e7d2503210227fd2617317870eb268167e3b71d2697498c5b7b2709b7d59ea62740b20e3580274fb72c65602795e07fe52427b202bbe4bd27e824e2fa2e2871645be4f628afebf6f7b2292134a2829a2926891e4c2d2a2c6856e34e2b2cd5af87872bc10d4a0efe2c2615e08f992cbfaf9b2cd62d0b243e46fe2d53739c67922d7f277ff8422dbd7b05194b2dfc72d0e8c42e220860ed992e2b4b5b93f02e48a560c33f2e56e01f301e2ea05e97ec512ea2924604d82ed05aa42f182f94ab3fbfc030bc892852023119291a3d9c315881dadd8d31b440b992f531c77b154b3c33903290ac3b339b3d560ecb33d8296150c93447c9ea297834a7a3297a3634ec9eb308673590c685f84a35ebf883c32a3604c4b09ffa361c1fd2a2c3365baa3753fe3783f8bce60437f866c3720638c9000c637c3a26ca5f85833a5400857ee23abfcbab846d3b385eb5a8e33b5449fb63183c254244ebc13cc25298abf93cc8bffd78f83cf19d2082b23e0e83f7a5013e9b3c80c4ff3ede0c44987d3eecb5726d54401d206994614093c4ed27dd4097601727734186217cdc2341cec665aff243b596f52ce64555c6a8767546dd11f3145d46f8d45f8ce2471efbc4ac0847428fab1db647589371e83a4762cff432c6478f6f6abb7747e14e06a5f2489122711b1048c74b80c2f0495853a13c6e4ace7489c51c4c6fa47026204c8c239a9c804caea5beb77a4cc582a0859d4ccaa41a139a4d2b380378e34d3b435b7da84dd5f1c3aceb4e76c74053324ea773e43a724f9dd4b3bd235025b24dc980506534a3b16a510200ce54d8517fcc8e1cbc51b452aed0cd51de0e489ef752cefa6d6a5e52e15805c0b65316633ceaed53353581a3e353e72f49fe245400f10883b9540827d69276543c7e10d29b5538024d5c0d5561f8993ff9561d22c4d88b56aaa64cdb5f56e1dd7a4a465757f057303b5831003ab82258d885bcb92e59031ec394fa592c1bb8daad59759c88143259c134b5625959ffee42e0be5a7560b61df45b0ee84d97e55db47f5d4b765dc537e922e85dd094e54c6e5e06168b4ad95e344246d3565f45c89d5fae5f786d94bd995f92cbbae65a612bb1ba894b624668feaddf6251e74e597e6253a313ecd462cb94be6828632589e20f97638062af785f63888b3e418e63bb1cf3d77763c1a4dda9d063f7e7a9867d6431d9e2c6a1643653cac207646b2bbfe6ce64cd26d84a4e64d9382370cf6582daf3343b6632c45fd3396671fe0892f46752648418b26776f3058e1e68b1563dd16d6953b3d3925569576a8352d969cc741e7b616ac0b34d2d446aff1b1b9fdc6b8d598f4a1d6b9ddcf831a06bf0c80d360b6d71a6b6edc56d7936779a736f944550ba7a6fed034e657670053323b8db707c0437bea670acb1f14e4a70f63add14ca7127322de87471b44838298a721667b694c8722adea3940772dd2891b1cd736c6da0f5087383e7495bf9739902f2b9fe749ffa8bef4174afcf55ee4574b95d1301d674c9bf90921174e34c60bd4a750cf58d894975545aa159bb7598561bfc6576a862858aef781087effe36786a3aeee83278c3e4ecb4ec78d50d4de64378e2df09749a7952cf235fbd79f3c3cc984e7a4f7a4aac867a73ce66bec67aa111f5b1de7ac7f833e94d7b463e418a4a7bc21cb688ff7ce7264f6b977d32a97ed9207d49b3c8ef677d4b687899bd7d8504ae6aa07e5030faf1e27eb981b1d4e57fd29400d3bf80051839f5e3804edb9d5cc281191cc81f1f81aa6603e33081dc7d4648f181e9d5bfec9b82069274cc2882b7a877d4568301fe152aa9834128cee558837f4a5567d683e3d39023ff84ba23c943d9850f1f993ae4859bd001740185bb5b784a6885e3849ebeba865c255e3d9286a19247570b86da43ef8e0086e368f8adb186ecc9435d73877d4ea24b0e87889b3f946487e8fd3fd17f88219955b95a8963fbbfaa1e89994601610889b13f72d4ac8a5760f71a308b58e832c3728bd4120b37598d7ea1caa8af8dfff20e16df8e789b565dc18eeec39d17868f12a447349d8fa8fb61253b8fef3caec9f290232698441c902804f5c74a904043850577906019cf2e4190de889d1959920d3f973b6a93ef33cbde0e947636aac35f94c7ed2612c69557d930c524963c9fd51bc797dd73860cb698382fa87c95987085ad5173988a8662cbc8990bd30cb85399935d73ec8f9a01934066729abe6e2bc5ca9afcb7f5f46b9b8b9562dbeb9b8dcfb723829c3489d044c99cdd20dda07d9d4801cea1339d580101afa89da1cc7066159dd25fb8edc49de1a9e182689e3ad25c04f89eb710a1a4989ebe7a22ce919edf09f412e09ee87304a9a39f503f0f4e309ff7400d4ec8a03991de6ab6a119733bfff7a142814b6398a1a61dbe205da1e5c6d07559a2b7f056d17ea3093c4d0b59a3a56878b857a41625f2fa9ea4b1f6cd3298a54156f2884ca57a94fb3097a5f61f81341da6137051cdb5a61c2413c232a63e9940438fa827a3f33483a85a4d0eb2e0a8aaec3b3f6ea9281c8eba12a9f904a1f228aa70031ce146aaab261e8488ab08963ad6a3ab914f51ea89abbaa0d2ea28ac9d1617b3cdacd3ffba949cad18012a238fad20a6abeb7fad5fc08fbca2ad72544a1714ad845a34ab0aad886c3cd474ada5840430a3adf353463957ae38ce35fba1ae41abc6e785ae5a4c093519aeafa38f4cd1afbcb1a53324b05973c75765b10a762a8424b20cdf05c599b2168bd00b24b2b7f600000bb2bdd8373212b30a23ea85c1b3144589ddedb396d482eaa1b4225fb6c491b4719fde3518b518da96dd7fb5236cbedd4eb6eb7a906a30b7239da7b9b3b7733237cab1b7737f1c6ca4b7fea884c144b871fe7ab684b89af5dd6dd1b932200985adba4bbd7de555ba4dbfa1d334ba795ad769daba993b463ebcbacaa01a767ebaff806efe94bc099a6124b2bc874eea90c0bc9021e652eabd7a7058ed0abe5469e22dacbe7e55719837bf1f155988aebf6cc089e702bf9e005cebddbfb504b36f4abfc0fc7e30dcc009dee4200bc0e9f189e29fc1b564e3550ac1c5451a301ac20a763e1008c253c91c44d6c25f484602f9c2ce63b0623fc2dde37bf772c37b26647ab0c5168f464599c57d453b20c6c5837b42cf44c5a8a0e5a27dc6135c4a5929c668ab0d3153c69b9cb6af87c76c664d1476c7a07aed7921c7bdd0cd314fc84ca0ddea9dc8626e95ff9fc8e4070e9cc1c8fbc427b665c90fc5dec30dc9632b9b965cc9f276b6ef46ca22235a8d99ca28446af9cbca3d85acc88aca8546989215cac056d26dbecae242642a3acafb7cc18ecdcb32ca9f263dcb34b70fcaf5cb73294b33ebcbc2a71ef0a3cbedb026af98cc7e84a2130bccb01b13b3baccb3155ac0bccce3d66684eecd8f90bc36b7cdf0ec882c89ce1b29fe3d0ecea11f4a2119cef59c7aaaf0cfa208f9fb74cfaefd932b01d058b82f5f14d0dc8b738598d111134ad797d12776ff79eed144e52283ecd1574e6e6583d160f272dfffd18d8d092848d19fb9e2ead3d1ab1e913142d21e3efc2abad2b5b9467836d2e084282916d3488d659d73d3d218b8af73d4039250fbc0d45cabc59c58d48a96df1306d5215859561dd53ccd87ae34d55a0373bd73d5eec07e5a38d62a60624dadd62d8a3532bed62f5a87fde7d6c3bea5ec62d6e2a2bb966dd78a07eda2cdd8556422e76fd87009c55276d8a593e28365d9aed993418bda5c87965cd6daa30d7d1460dad3e19078dcdc08881ca493dc35bbb54cbedc6d7cc36995dd230d3467caddddd23b9becde21e6d0411ade2808294b8bde6bbee0f05ddea9b5ebf8abdee2e1cb1f70dfa581ea04d1dfd615225e71e03715990bece13203336e2ae1ad773a751be1af6d08f052e1e09b3b4454e20a8d5e8c73e23a11eba546e29e3707253ce2b812f1540be2bd7d162ac5e2c6152bfca7e36c845dbda1e38b1fddedafe485e23ee9e6e4df14a58509e4f45ebbbe83e4fc0f601688e56f7ff528e2e57b0bb34909e65cb721a449e680bf104214e6e5ba47e258e74f769bd7e3e87f1bd6d18de8f90f0024cbe943202f5593e9bf195b30a0e9c80776c996e9e65df180d2e9f44e444317eb28344c6dcbeb7e3289108fec5091f4aa48ec6a0cb0e0b3ed18ab424248edbe28a6cff3ee29b5f73b15ee71313c0c0beec12a729a4feeca532ed499ef55b06879a5ef83575d60b1efc434deaefcefde7d1ae0c7f01c21e99a40f02a0b77bb72f06455f0e312f2981e8f0462f29f725a82dcf2a94b11f74cf2b8c6ab1297f367df8eca44f37c63895c8cf551cff1a9a4f5be2844cc27f660541244bff67f60b2cf4af6a51a90d79ef6f0c26f6bc6f6ff0fdeb607f702b26e6312f76f5eae1525f770934a2a0ff77f9c8dd232f812e4398a71f818e2c35d95f8439a940d76f8c5bc612414f8f846d0dd27f91cad848fc0f940acb1b342f9685e30e07bfa18e26c8740fa2d47fb9776fc30cb597183fc72be2f2682fd8955af5243fd9d1623ae01fdab5e77b0b3fdb25401f967fddd62cf307efefc1f203f99ffbd934bc58b", "answers": [{"v": "ea446cc087636413537b436fc292f049", "iv": "hbVSyCmoSAgDrDLG", "ct": "h7xW4HLseeDCrQWvaDAljgTqe6hKpGgaa0N+c34ju5USY2l8mFNr7oEjZlX4O1944orvlndVLUKSAXUUCd3i2s8mzJ8JaUOZkr8upctHsQA8rrb1Aj1ob+e5VwKhqZSBayRkab6v7ZXRFhhrI6EZ/h1uoQxIygSB0VKKEK72vymDNyAn5uD9jyJHVId3K1d32gmjHc45C/0zFogOEdZy8npz1CAGpdSvClgWBGElzeK7TULESvLwEdUwVTC2UtqF7DRd/HK0y9+lhQNwEXnh+fuLYkUEqEHZ20IBRjocC2i5H1epZw8QyfrmujImavdBu1WbQpuo7sEuVL+maRbIDd2eB7FuCoQJVwwLhRIclEwjpivTO1YXWc6Q73tmqgUJE7yMgrJK5ekBsmOXggztmcs3aQVwPjiy5/Si07arSsXuvkQocGC1s0oFIisQB/XHkz6+K/uPCQdrH/DWpyt8IzmlEf/tT9v3ck/hzVBCQ8WGFTAD8S4AnK/Wg0qB+XCjpT53/9KCbQUbBVzxEKPYP4GAG9JXUnDQRviKYh5mKqt07rfndCq+SnoPf4F1Xgbud0GJ0ZBDfPUlSR4u1omr1IpDpi5s32VitAp9D3y30ZCFTIZGr9J7a93fKiLks5HEbdamEOjlaCe0TugzWpoBfX6334FnCARobrUvvUhU77YXZT3qaHQDdl88oAF45HpP9Hd6v0hjui+v8iaTT088P0pj1d2aPDF1LW+je/oJCwTJEzEF/oHlL55kj3YgDRZn/01FFjC63XV4DKPkMMbmzn57vqJtUH8nr2jGBdSCJPK/OCnp51lP9tf9qa4+7ZteWIKQNjm3hNyF4UPqQnkQyNSek5RSZRImO72W/mkOARa5X156PeRwE34ZhwVmdE7rzU+8fUteedHiF02HOUFVBep5HKCXX+5wj96Ew6YoJ3koeuvfMD5uvXzudyqPksxgVwxGcifJNSUNzHQnPg8cNZSBrfOWNBqPePcegpKSrj9yxp7t2kZFdSoRGQ=="}, {"v": "feac01c8bd8c228d385ba7fd5c96d71a", "iv": "L3o0oi5CUs+kvrsG", "ct": "3ZG3q5aiEVwqAzSPIYGI8KjPPezOenkPiWv2Sz5UI+CUs67G4qmQaKon9eFBadb5XoDZjHtCdZFhrhYxIh42GPELky4HylF42+y/tLSvlR0nJb3a8wqDO253ZrfaSUiWboh0+qPO3x/e3J2RonRKk/nxyatpUr298OPZgz+2Ctz3d3Ma+0B5aqtOY2CO/usw3jH0gpilRTKlfCtFW4cBkLmpbDLNaLkCdBNTtoUbgi4CgT488CHk41FERYRLlnYzZJjodyGYA+1+dcmCGm9V4+a7pM12xNBr+Xnabn0GS9m+nUmVWeZBwj0OHE/xCrFm6kBQmfasX+A5Spwh6rUdNeLiKe0pV8jm17ChBzq5UW4ngmTU3UaDCmYhWNcnt7fU600nwQz3B4KgmIhqVW7C89YmITi1qqjFOHc6WkXAlSJoM1f8T4xeQFGBYIIJ6rmi814Rc6ognew3Lcr8ZYc9hOUARWgPahJkZodZd5kO0NOfbCM7jjjZmAtbPBZHaILbTfq+0aA6ICRWrrnNz4ksH5pHmrSGaSdkv5vY3Ke1qZMgAbUfI5Q98u0uD6a0AWwCaqQzMw/XF7sQO2waIFtEeCR9bV1QeNDnT00DChQjaluiW1aq6xymi6JbfY5iTl1S13cXDltKyf9hLVDEV5WOZDoaZ1fXbymq4MOq8lEEdbra7cctfuJ9lNcekwI4S1BRLDeCg/8ZgkGTgLNfrUsaPHgf1OXd8eytFFQLlGoKZLTIP3Qs1hAPWzCYxbkqe8hqLU6Rl6E40CSMotMDduLSMVipJZXJqbbEslCry6hzbyp/r0qO1jOfgqSbIjmjJ6Jh1C2o0mgTZNnSIzLBm5kLNy1p0w3CH7jn8pNtEGj8yfQaXuNaFBmFaq5Dk2/Fw5VKjrf8782l5Xnqndx2CHYA78DPxuolsClVbRQxpdrKS5nkkazMS2NPNlU2i/Dj64nPza/9G4YccJY4K1SmhFuvf3aHDZ7/bHosX229noVnEKXkvoZ0JjgtEtVx4g=="}, {"v": "c319ff4e28bbbfd45b810f13f48b16ff", "iv": "n2XQrxHO4fSq4u3Q", "ct": "G8JePufypJN6s8F/4kG5dbULSW7z/PBqmdNVGzRhQKKNTyuiVQxJPUf/IBRBulDrViECQpqYRrSXzy0/cVmP6xddXvNf0qvoKNXwVS73waC3A78I7T6xTWYCFzBzcmbDMpquFSk4VhxksEzzaEllr/PDjv4dZoVFG9MoGhBvsHfMAi/sV+TLZjO5vn6T1NnPZbcmydwIC9LMYXycS29zmJoRjXny7yNKnph9mRQrP8bGkQ8qBWZ75H3vP4pXlviiSBldtVqbvbSwQdIyVVAS29oTJdmW/wktilqrAErVU2UG48TapVLBGMDMiRnfmiQ7yjfJT7v3qwZA9CfSvP2f//dOGqceoa8lFUd778boGyA8dNwbQWM0egdRmYGRjgYhmzaVblfd+2vc/wmECs5Z/mzqg4HwDCmm6jDE3UX0ggLfhnT2zpng9apyihUK9uzSoZebyLSRuZkZnvThr6dprWaVvwprWUTKsgywl6aqa5kZcK5AX8inkp3PO1oQha8r5+WelNoSOnklqFBTpVANzWzUTQGNfz8O6Fc8wEX+PhRXnZ6VRWFVcI0Auhwxez/cm04iYlKbcZXh2pMdHkoZValhcA/iicfU/crlejmRNCMilBOJDJcoBgUxRxTFiZFENdCsM5EBHDaIhQyxd5gFe/JvdI1dUwl1vVLWAp0aSWY0mNTAKDS2gUQjn5q8jkQYnV7wH8EK0nNMWO3dBrON/yZRmHPDBYCjzqDoxOg6isPyic/er+6DXprdrGLDzBFJMLNbCnu0VmaGRkUW7Kj3S02UyiI7A6WjDsbB4m6lEiD2gLr2XUOx96/c1e3ACKIjGDx/9TR64DGANsffHihPZr1Qombv5d0KK0Gzk4MBLoHCQKP7XugO1PSzPOpxqjxFQAdtR3f2ONspgrVG26OCQ9BiU9Zdkek4oh6qeWGX3/ef6cEjywrScn9Epk9T0tU2nosSE+13xsirYJqkf4SZUFtCGqg5SNEjqKp/GQpU4YP7IQ/hqlRbAOI5wg=="}, {"v": "58c445dfbaca84fde3bd675db35adad2", "iv": "2OVuAOZStSjxT8Fo", "ct": "XcvuK28fyvr6Cr/TbgbXMoGKjn19XN0Tj6ZJP6vRBNBE1nHCMyAm0DxP9nuiu2gmtJLQz3HuD6WE2wh0wTM01+KYK9e8L1Ngz9nEFYhXmDMhwjJ4bkeraEWJ6nrJkECqdDJB28uSdBrbu9CJEIv1w21v+xuxr7hiIo2YP1ZdsADAa02ILuVcPuEaM4XRdYjL68zdey8RDp20Urk5dnMaouPFx+vQ1n+Qs7uW6hLreyrTYX1cKfFOMyMpuYyQ5TQ43v5YT+GpXBTRjQxz4+0CdCVxZ3Wl7QoLJLrz20REoi9f8U7Zhu7wW9QSTOjY+3oXi6nuBTtVRjFu7/dAgGZWEGCv9J2LBrim0mRkQXK9qvwmKm5oXlDOD8eJoicxImHl+VvW4LCdmQ/ZtHmAuWjd6mYkeQeTzrV3VtxJY7jigyiaOL7jOANXOuJW2XqruZ7RRmfAi+6avrjqyNf5YT8VPb8U+FAHmm1M59z/iYMo/fzxPVQ+D0ahMaSJNfWT3WxirKM8PvBjlD2S7MGJLAyHMieclFV9htBQfvwK8K5FMej1eTwUO+G6wOCvSS/EF2OWb2ltrN2NAUdWQVpBmXIlp4+dE3ceablUrmZBrDpFlJqMr/GeA1H+YzclaKxoShqrsArNxbhVOj3I2u+QllSU0SLUf1fPqLe9BzAP9YIY6puA34kynCP508HYr43DTGZIPABo6bvNSMPj/o4BAakk/s/2AmFTEIxjgXKKRuPxFxvpt6JVWJjBXom48rak1SEEmlXeXUv+oEKvwwI62ttImnGEvGig0DcfOYoj2s8IO0EP0RPbWvczVGnkiYunfnycJlmpoeky0oht96FCEg0XE8VAKA6nZ4HvMdTx5iUqcslQQhmDCdRYGdzlJWaTkQJ7oGxyNRKQHQpFvhPX/BPNRulsDWK9Zqyb/3Ah5DLJBZc63OAZ1BrxAu0l2Em2DXumiqOsJcDgcEw1Mh8rbun52CRfTuThaKOUuVfrg1SJMg9bL2VtfGwx/6qC0g=="}, {"v": "2122fb9872acee3c06a0e0ce166b82a2", "iv": "jveW1IVlF2ti4ofh", "ct": "DC6vZypPP7ZW2rAV+32bvybNNo9ivO4/ITtelXx+LP1/8fx10OZ1NzXV6u1Ke7eaAbsDVlQbThdej1+eF9r09HSG6QTTKYsWLmfzRvw896LFd34bo3G+/Sb8rzjiOM2C97vO4W47fKQsIDfym8sXD//0w1L1krYWWsvu9a38ZJmfcuexUfeMfCEUDm5RFDvkLhB/2+x1jZNymHOoROtVMa/6SxUX/i+z6zMOxHge9Q2l5kHvuMGNPVVFb+CpZ5zGBeHKh1T1a140DT5STOJTO+8ZyFzTrYxXF1Nsfntep/wX46+wUjB4Ik21TCsZJ06uuGH1G32cvpgE60sWwD2KK9sx3dPewfMshvNLa9thwa/n1KqSaWRh5VH13b0gS7pdS7NaVYe1anfNeVMBabV1K9ldFGljQuMpf7Ggp0+lopFdVS5wk1maGrQKUIrVrPX4dJohqsDOFN74Rr0sLOzRrwgrkfC3PKQEekznt3dXzf0OSq73RetrOkS/ICl71v7u7XIcbG92C9AwiPO60pGdT4SJPlj3roAtWbMbZKHPD44sJZ8sqBYPd9kF3FM3mziYWkg5OyONnGRU9L1WOYFRpvDb03cq1rlbAxXUVrMnMw2B4Z2acLTlDDiBM2yJL9lM4f69CIHhHwt3nl5ZQIYzJ9lGgbueGNwqtEx4amyhrsVZu54SA52HexDptTKw9A/KoSQgDvcH05mcXb0nTIL7jnSFjtPnV9CvaI3e1b5zTIVQDK+Hy0q4/xqc4A8RuxFC0BVnfmKc2uhVkTaXHeenskGLnHTTPiNCAMexl7aTjIume09ZAprEhtWa9Ovh8zXEpzBjYu3x0Nf3GeB1IuvGxjZvtKC8U/yuej3MCf50Rd1tBP0osgvtjOEIjBx2KadFJV6FjvvAi+FxjI2Zo3S2x0h73N5AHVWIMTExFITsaMqd5fGFpx5UhoUtPvgKEXuKMkz0OA2IlyKvjtO7gwzgebfrWXQNNrgy2UuZijkPKWWT8U7iDYj6Qjs3qw=="}], "hints": ["TmFtZXMgeW91IGhhdmUgY3Jvc3NlZCBvZmYgc3RpbGwgY291bnQgZm9yIGNsdWVzIDEgdG8gNS4gVGhhdCBpbmNsdWRlcyB0aGUgMTQgY29ja2F0b29zIGluIEFwcGVuZGl4IEE6IGJlaW5nIG9uIHRoYXQgbGlzdCBkb2VzbuKAmXQgbWFrZSBhbiBhbmltYWwgaW5ub2NlbnQu", "Q2x1ZSAxIHNheXMgYXQgbGVhc3Qgb25lIG9mIGV2ZXJ5IGNvY2thdG9vLiBBIGNoYXB0ZXIgdGhhdCBwYXNzZXMgY2x1ZSAxIGNhbiBob2xkIHRoZSBzYW1lIGNvY2thdG9vIHR3aWNlLg==", "Rml2ZSBvZiB0aGUgMTQgY29ja2F0b29zIHBhc3MgY2x1ZXMgNiB0byA5LiBDaGVjayBlYWNoIG9mIHRoZWlyIGxpc3RpbmdzIGFnYWluc3QgY2x1ZSAzLg==", "VGhlIGtpbGxlciBpcyBpbiB0aGUgY2hhcHRlciBuYW1lZCBhZnRlciB0aGUgc3BvdHRlZC10YWlsZWQgcXVvbGwu"], "chapters": ["Rankinia diemensis", "Pseudechis guttatus", "Sminthopsis douglasi", "Chelodina longicollis", "Carcharhinus leucas", "Mobula alfredi", "Dasyurus hallucatus", "Polytelis swainsonii", "Panulirus ornatus", "Litoria fallax", "Cherax destructor", "Pseudomugil signifer", "Limnodynastes tasmaniensis", "Menura novaehollandiae", "Lasiorhinus krefftii", "Petaurus norfolcensis", "Phascogale tapoatafa", "Myiagra inquieta", "Dasyurus maculatus", "Crinia signifera", "Notamacropus agilis", "Cincloramphus mathewsi", "Falco berigora", "Hydrophis platurus", "Malurus lamberti", "Ctenophorus nuchalis", "Tiliqua multifasciata"], "species": 652};
+const $ = id => document.getElementById(id);
+const enc = new TextEncoder();
+let shown = 0, busy = false;
+const known = new Set(C.known.match(/.{12}/g));
+const norm = s => s.toLowerCase().normalize('NFKD').replace(/[^a-z]/g,'');
+const hex = h => new Uint8Array(h.match(/../g).map(x=>parseInt(x,16)));
+const tohex = b => [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+$('ch').insertAdjacentHTML('beforeend', C.chapters.map((n,i)=>`<option value="${i+1}">Chapter ${i+1}: ${esc(n)}</option>`).join(''));
+
+function biscuits(){
+  const left = 9 - shown;
+  $('bix').innerHTML = Array.from({length:9},(_,i)=>{
+    const x = 62 + i*42, y = 272, gone = i >= left;
+    return gone ? `<circle cx="${x}" cy="${y}" r="16" fill="none" stroke="#a87a25" stroke-width="2" stroke-dasharray="4 4"/>`
+      : `<circle cx="${x}" cy="${y}" r="17" fill="#9b5a24"/><circle cx="${x}" cy="${y}" r="14" fill="#c27a3a"/><path d="M${x-7} ${y-3}l5 2 2-6M${x+2} ${y+6}l3-5 6 1" stroke="#7a4219" stroke-width="2" fill="none" stroke-linecap="round"/>`;
+  }).join('');
+}
+
+async function derive(p){
+  const base = await crypto.subtle.importKey('raw', enc.encode(p), 'PBKDF2', false, ['deriveBits']);
+  return new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:hex(C.salt),iterations:C.it}, base, 256));
+}
+async function ver(k){
+  const m = new Uint8Array(5+k.length); m.set(enc.encode('check')); m.set(k,5);
+  return tohex(await crypto.subtle.digest('SHA-256', m));
+}
+
+function hints(){
+  const box = $('hl'); box.innerHTML = '';
+  C.hints.forEach((h,i)=>{
+    const d = document.createElement('div'); d.className = 'hint';
+    if (i < shown){ d.innerHTML = `<p><strong>Hint ${i+1}.</strong> </p>`; d.firstChild.append(new TextDecoder().decode(b64(h))); }
+    else if (i === shown){
+      d.innerHTML = `<div class="row"><button type="button" class="q">Give Opal biscuit ${i+1}</button></div>`;
+      d.querySelector('button').onclick = () => {
+        d.innerHTML = `<div class="row"><span>Sure? This gives a little more away.</span><button type="button" class="q solid">Yes, show it</button><button type="button" class="q">Not yet</button></div>`;
+        const b = d.querySelectorAll('button');
+        b[0].onclick = () => { shown++; hints(); biscuits(); };
+        b[1].onclick = hints;
+      };
+    } else d.innerHTML = `<p class="small">Hint ${i+1} unlocks after hint ${i}.</p>`;
+    box.append(d);
+  });
+}
+
+const show = (cls, html) => { $('res').innerHTML = `<div class="result ${cls}">${html}</div>`; };
+
+$('f').addEventListener('submit', async e => {
+  e.preventDefault(); if (busy) return;
+  const ch = $('ch').value, raw = $('nm').value.trim(), n = norm(raw);
+  if (!ch){ show('warn','<p><strong>Choose a chapter first.</strong> The same animal can appear in many chapters.</p>'); return; }
+  if (!n){ show('warn','<p><strong>Type a name first.</strong> Use the scientific name as it’s printed in the book.</p>'); return; }
+  busy = true; $('go').disabled = true; $('go').textContent = 'Checking…';
+  try{
+    const k = await derive(ch + '|' + n), v = await ver(k);
+    const hit = C.answers.find(a => a.v === v.slice(0,32));
+    if (hit){
+      const key = await crypto.subtle.importKey('raw', k, 'AES-GCM', false, ['decrypt']);
+      const r = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM', iv:b64(hit.iv)}, key, b64(hit.ct))));
+      show('good', `<p>Case closed. The killer is</p><p class="big"><i>${esc(r.name)}</i>, ${esc(r.common)}</p><p><strong>${esc(r.where)}.</strong></p>${r.story.map(s=>`<p>${esc(s)}</p>`).join('')}<p class="small">${esc(r.trap)}</p>`);
+      document.querySelector('.top svg text[fill="#b23a2a"]').textContent = 'SOLVED';
+    } else {
+      const kn = known.has((await ver(await derive(n))).slice(0,12));
+      if (kn) show('near', `<p><strong>Not this one.</strong> <i>${esc(raw)}</i> is in the book, but this listing isn’t the killer. Check it against all nine clues again.</p>`);
+      else show('warn', `<p><strong>We don’t recognise that name.</strong> It isn’t one of the ${C.species} animals in the book. Check the spelling, and use the scientific name, not the common name.</p>`);
+    }
+  } catch(err){
+    show('warn','<p><strong>This browser couldn’t run the check.</strong> Try again in an up-to-date browser such as Safari, Chrome or Firefox.</p>');
+  } finally { busy = false; $('go').disabled = false; $('go').textContent = 'Check answer'; }
+});
+
+biscuits(); hints();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
